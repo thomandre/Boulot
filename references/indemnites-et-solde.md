@@ -1,5 +1,7 @@
 # Indemnités, préavis, solde de tout compte, documents de fin de contrat
 
+> Révision : 2026-11-26 · validité : 6 mois
+
 Ce fichier donne la **méthode**. Les taux, plafonds, tranches et barèmes se récupèrent à chaque fois sur les sources officielles — ils changent au moins une fois par an (plafond annuel de la sécurité sociale, SMIC, barèmes, avenants de branche).
 
 ## 1. Méthode de calcul d'une indemnité de rupture
@@ -8,7 +10,7 @@ Toujours produire **trois lignes**, dans cet ordre :
 
 1. **Calcul légal** — formule du Code du travail.
 2. **Calcul conventionnel** — formule de la CCN (IDCC), qui prévoit souvent une base ou un taux plus favorables, parfois avec majoration selon l'âge ou le statut cadre.
-3. **Montant retenu** = le plus favorable au salarié, **avantage par avantage**, sans panachage des deux formules.
+3. **Montant retenu** = le plus favorable au salarié. On compare des avantages ayant le même objet (ici, l'indemnité de rupture) : on retient la formule la plus favorable, sans cumuler les deux ni panacher leurs éléments.
 
 Puis mentionner ce qui s'ajoute éventuellement : indemnité supra-légale négociée, indemnité compensatrice de préavis, indemnité compensatrice de congés payés, contrepartie de non-concurrence, primes au prorata, épargne salariale.
 
@@ -44,7 +46,7 @@ Composition à passer en revue systématiquement — c'est la check-list qui év
 
 - salaire du mois de sortie, au prorata ;
 - indemnité compensatrice de préavis le cas échéant ;
-- indemnité compensatrice de congés payés (congés acquis non pris, y compris ceux acquis pendant certains arrêts de travail — le régime a évolué, vérifier) ;
+- indemnité compensatrice de congés payés : congés acquis non pris, y compris ceux acquis pendant un arrêt maladie non professionnel (dans une limite annuelle) ou un arrêt AT/MP (sans limite), les jours reportés et les congés interrompus par une maladie (loi n° 2024-364 du 22 avril 2024 ; L3141-5, L3141-5-1, L3141-19-1 et suivants, L3141-24) ;
 - RTT et jours de repos non pris, compte épargne-temps ;
 - indemnité de licenciement / rupture conventionnelle / départ à la retraite / fin de contrat ;
 - primes et variables au prorata (13e mois, objectifs, ancienneté), selon les conditions d'ouverture du droit ;
@@ -74,7 +76,7 @@ Ne jamais annoncer un montant net sans avoir vérifié le régime en vigueur. Po
 
 - exonération de **cotisations sociales** dans certaines limites indexées sur le **plafond annuel de la sécurité sociale** — barème sur `boss.gouv.fr`, rubrique indemnités de rupture ;
 - assujettissement à la **CSG-CRDS** selon des règles distinctes de celles des cotisations ;
-- **contribution patronale spécifique** applicable à certaines indemnités de rupture conventionnelle ou de mise à la retraite — taux à vérifier, il a changé ;
+- **contribution patronale spécifique** (L137-12 CSS) sur la part exonérée des indemnités de rupture conventionnelle et de mise à la retraite — taux relevé par la LFSS 2026 pour les contrats dont le terme est postérieur au 1er janvier 2026 (URSSAF, mise à jour du 13 juillet 2026) ; exonération spécifique pour la mise à la retraite d'un salarié en CDI de valorisation de l'expérience. Vérifier le taux en vigueur ;
 - **imposition sur le revenu** : exonération partielle selon la nature de l'indemnité, et régime différent lorsque le salarié est en droit de liquider une retraite à taux plein — voir `impots.gouv.fr` ;
 - **indemnité compensatrice de préavis et de congés payés** : traitées comme du salaire, donc soumises à cotisations et impôt ;
 - **indemnité transactionnelle** : régime dépendant de sa nature (indemnitaire ou salariale) et de sa qualification dans le protocole.

@@ -1,15 +1,19 @@
 # Cas sensibles — protections et situations à risque
 
+> Révision : 2026-11-26 · validité : 12 mois
+
 Ces situations transforment complètement la réponse. Les vérifier **avant** de décrire une procédure de rupture : une procédure ordinaire appliquée à un cas protégé est nulle, et le conseil donné serait faux.
 
 ## Salariés protégés
 
 **Repères** : L2411-1 et suivants.
 
-Concernés : membres élus et suppléants du CSE, représentants syndicaux, délégués syndicaux, représentants de proximité, conseillers prud'hommes, conseillers du salarié, défenseurs syndicaux, membres de certaines instances, candidats aux élections, et anciens titulaires pendant une période de protection postérieure au mandat.
+Concernés (liste complète à L2411-1) : membres élus et suppléants du CSE, représentants syndicaux, délégués syndicaux, représentants de proximité, conseillers prud'hommes, conseillers du salarié, défenseurs syndicaux, membres de certaines instances, candidats aux élections, et anciens titulaires pendant une période de protection postérieure au mandat.
 
 Conséquences :
-- **toute** rupture à l'initiative de l'employeur (licenciement, rupture conventionnelle, rupture d'essai, mise à la retraite, rupture anticipée de CDD, non-renouvellement de CDD) suppose une **autorisation préalable de l'inspection du travail** ;
+- **toute** rupture à l'initiative de l'employeur (licenciement, rupture de période d'essai, mise à la retraite, rupture anticipée de CDD) suppose une **autorisation préalable de l'inspection du travail** ; la rupture conventionnelle, bien que bilatérale, y est aussi soumise ;
+- pour l'arrivée du terme ou le non-renouvellement d'un CDD, l'inspecteur du travail doit être saisi **avant le terme** pour constater l'absence de discrimination (L2421-8, L2412-1) ;
+- un transfert partiel d'activité emportant transfert du salarié protégé suppose aussi une autorisation, y compris par convention tripartite ;
 - consultation préalable du CSE dans certains cas ;
 - la rupture conventionnelle passe par un formulaire spécifique et une **autorisation**, pas par TéléRC ;
 - une rupture prononcée sans autorisation est **nulle** : réintégration possible et indemnisation lourde.
@@ -31,13 +35,13 @@ C'est un contentieux dense : donner la trame, vérifier chaque étape sur les so
 
 ## Grossesse, maternité, parentalité
 
-Protection **absolue** pendant le congé de maternité, et **relative** avant et après (rupture possible seulement pour faute grave sans lien avec l'état de grossesse ou impossibilité de maintenir le contrat pour un motif étranger). Protections voisines pour le congé de paternité et d'accueil, le congé parental, l'adoption.
+Protection **absolue** pendant le congé de maternité **et les congés payés pris immédiatement après** (la rupture ne peut ni prendre effet ni être notifiée), et **relative** depuis la grossesse médicalement constatée et pendant une période suivant ces congés (L1225-4) (rupture possible seulement pour faute grave sans lien avec l'état de grossesse ou impossibilité de maintenir le contrat pour un motif étranger). Protections voisines pour le congé de paternité et d'accueil, le congé parental, l'adoption.
 
 Une rupture prononcée en méconnaissance de ces règles est **nulle** — hors barème L1235-3, avec réintégration et rappel de salaires.
 
 ## Accident du travail et maladie professionnelle
 
-Pendant la suspension du contrat pour AT/MP, la rupture n'est possible que pour faute grave ou impossibilité de maintenir le contrat pour un motif étranger à l'accident. Régime distinct de l'arrêt maladie ordinaire — vérifier lequel s'applique avant toute réponse.
+Pendant la suspension du contrat pour AT/MP (L1226-9 ; nullité par L1226-13), la protection joue dès que l'arrêt a une origine au moins partiellement professionnelle connue de l'employeur au moment de la rupture. La rupture n'est possible que pour faute grave ou impossibilité de maintenir le contrat pour un motif étranger à l'accident. Régime distinct de l'arrêt maladie ordinaire — vérifier lequel s'applique avant toute réponse.
 
 ## Arrêt maladie ordinaire
 
@@ -65,7 +69,7 @@ Aucune rupture ne peut être fondée sur l'âge. La mise à la retraite obéit �
 
 ## Situations où le skill doit ralentir
 
-Dans ces cas, donner l'information de cadrage puis renvoyer explicitement vers un professionnel (avocat en droit social, défenseur syndical, inspection du travail, service de renseignements en droit du travail au 0806 000 126) :
+Dans ces cas, donner l'information de cadrage puis renvoyer explicitement vers un professionnel (avocat en droit social, défenseur syndical, inspection du travail, services de renseignements en droit du travail des DREETS / DDETS au 0 806 000 126, numéro unique qui oriente vers le service du département, horaires variables ; ils informent mais n'interviennent pas dans l'entreprise, c'est le rôle de l'inspection du travail) :
 
 - salarié protégé ;
 - inaptitude et AT/MP ;

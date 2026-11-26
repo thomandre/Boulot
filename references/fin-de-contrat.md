@@ -1,5 +1,7 @@
 # Fin de contrat de travail — référence principale
 
+> Révision : 2026-11-26 · validité : 12 mois
+
 Sommaire :
 1. Qualifier la situation avant tout
 2. Licenciement pour motif personnel (disciplinaire ou non)
@@ -87,24 +89,25 @@ Ce champ est le plus procédural du droit du travail et le plus sanctionné : au
 
 ## 4. Rupture conventionnelle individuelle
 
-**Repères** : L1237-11 à L1237-16. Réservée au **CDI**. Repose sur un **consentement libre** des deux parties : ni l'une ni l'autre ne peut l'imposer, et aucune ne peut être contrainte de l'accepter.
+**Repères** : L1237-11 à L1237-16. Réservée au **CDI**, hors période d'essai (exclue en CDD, intérim et apprentissage). Repose sur un **consentement libre** des deux parties : ni l'une ni l'autre ne peut l'imposer, et aucune ne peut être contrainte de l'accepter.
 
 **Trame** :
 
 1. Un ou plusieurs **entretiens**, au cours desquels chaque partie peut se faire assister (conditions d'assistance à vérifier ; si le salarié est assisté, l'employeur peut l'être aussi et doit en informer le salarié).
 2. Signature de la **convention de rupture** (formulaire Cerfa), définissant au minimum la date de rupture et le montant de l'indemnité spécifique.
 3. **Délai de rétractation** ouvert aux deux parties, à compter du lendemain de la signature — durée à vérifier. La rétractation se fait par écrit, sans motif.
-4. **Demande d'homologation** à la DREETS via **TéléRC** (`https://www.telerc.travail.gouv.fr`). Dépôt dématérialisé obligatoire ; formulaire spécifique et procédure d'**autorisation** (et non d'homologation) pour un **salarié protégé**.
+4. **Demande d'homologation** à la DREETS via **TéléRC** (`https://www.telerc.travail.gouv.fr`). Dépôt dématérialisé obligatoire, sauf impossibilité d'utiliser le téléservice (cerfa n° 14598, après information de la DDETS) ; formulaire spécifique et procédure d'**autorisation** (et non d'homologation) pour un **salarié protégé**.
 5. **Délai d'instruction** de l'administration, au terme duquel le silence vaut homologation — durée à vérifier.
 6. Rupture effective au plus tôt le lendemain de l'homologation. Pas de préavis, mais les parties fixent librement une date de sortie postérieure.
 
-**Indemnité spécifique** : ne peut être inférieure à l'indemnité **légale** de licenciement, et à l'indemnité **conventionnelle** lorsque la branche le prévoit et qu'elle est plus favorable. Vérifier ce point sur la CCN : c'est une erreur de calcul fréquente, et elle fait tomber l'homologation ou ouvre un rappel.
+**Indemnité spécifique** : ne peut être inférieure à l'indemnité **légale** de licenciement (L1237-13). Pour les employeurs couverts par l'avenant n° 4 du 18 mai 2009 à l'ANI du 11 janvier 2008, elle ne peut pas non plus être inférieure à l'indemnité **conventionnelle** de licenciement si celle-ci est plus favorable (Cass. soc. 5 mai 2021, n° 19-24.650). Certains secteurs ne sont pas couverts par cet avenant : vérifier le champ et la CCN avant de l'appliquer — c'est une erreur de calcul fréquente, et elle fait tomber l'homologation ou ouvre un rappel.
 
 **Points de vigilance** :
 - consentement vicié (pressions, menace de licenciement, contexte de harcèlement) → annulation, avec les effets d'un licenciement sans cause ;
 - rupture conventionnelle pendant un arrêt de travail ou une protection : possible dans certains cas mais scrutée, vérifier au cas par cas ;
-- elle ne purge pas les litiges antérieurs (heures supplémentaires, rappels de salaire) : seule une transaction distincte, postérieure à la rupture, le peut ;
-- **conséquences sur l'assurance chômage** : ouvre droit à l'allocation, mais les paramètres d'indemnisation évoluent régulièrement — vérifier sur `francetravail.fr` avant toute affirmation ;
+- elle ne purge pas les litiges antérieurs (heures supplémentaires, rappels de salaire) : seule une transaction conclue **après l'homologation** (ou l'autorisation pour un salarié protégé) peut régler un différend sur l'**exécution** du contrat ; elle ne peut pas remettre en cause la rupture elle-même (Cass. soc. 26 mars 2014, n° 12-21.136) ;
+- **conséquences sur l'assurance chômage** : ouvre droit à l'allocation, mais depuis le 1er septembre 2026 la durée maximale d'indemnisation est **réduite** par rapport aux autres ruptures (voir `chomage.md` §2 et `veille.md`) — vérifier avant toute affirmation ;
+- **salarié protégé** : recours en nullité dans un délai de douze mois à compter de l'autorisation, ou de l'homologation si la rupture a été homologuée à tort sans autorisation (Cass. soc. 10 nov. 2026, n° 23-23.782) ;
 - **régime social et fiscal** de l'indemnité : voir `indemnites-et-solde.md`, il diffère selon que le salarié peut ou non liquider sa retraite.
 
 ---
@@ -130,8 +133,12 @@ Ce champ est le plus procédural du droit du travail et le plus sanctionné : au
 Trame : mise en demeure par lettre recommandée avec AR ou remise en main propre, invitant le salarié à reprendre son poste ou à justifier son absence dans un délai fixé — durée minimale à vérifier. Modèle officiel disponible sur code.travail.gouv.fr.
 
 **Vigilance forte** :
-- le salarié peut renverser la présomption en justifiant d'un motif légitime (santé, exercice du droit de retrait, droit de grève, refus d'une modification unilatérale du contrat, non-paiement du salaire) ;
-- ce dispositif a été très discuté et a connu des évolutions contentieuses : **vérifier son état du droit à la date de la réponse** avant de le recommander ;
+- le salarié peut renverser la présomption en justifiant d'un motif légitime (santé, exercice du droit de retrait, droit de grève, refus d'une modification unilatérale du contrat, refus d'exécuter une instruction contraire à une réglementation — liste indicative de R1237-13) ;
+- le dispositif est en vigueur : le Conseil d'État a validé le décret (CE, 18 déc. 2024, n° 473640), à condition que la mise en demeure **informe expressément le salarié des conséquences** d'une absence de reprise sans motif légitime ;
+- il ne s'applique ni en période d'essai ni aux CDD ;
+- l'administration le présente comme une **faculté** : l'employeur peut aussi rester sur le terrain disciplinaire. La Cour de cassation n'a pas encore tranché la question de l'exclusivité — vérifier la jurisprudence à la date de la réponse ;
+- si le contrat est encore suspendu (par exemple visite de reprise non organisée après un arrêt de travail), l'absence n'est pas fautive ;
+- contestation directement devant le bureau de jugement du conseil de prud'hommes, qui statue au fond dans un délai court (R1237-13, L1237-1-1) ;
 - conséquence lourde pour le salarié (pas d'allocation chômage) ; l'employeur qui l'utilise pour éviter un licenciement s'expose.
 
 ---
@@ -155,7 +162,7 @@ Trame : mise en demeure par lettre recommandée avec AR ou remise en main propre
 
 **Indemnité de fin de contrat** (précarité, L1243-8) : due sauf exceptions — refus par le salarié d'un CDI sur le même emploi, contrat saisonnier ou d'usage, contrat avec un jeune pendant ses vacances scolaires, poursuite en CDI, rupture à l'initiative du salarié ou faute grave. Taux et assiette à vérifier ; simulateur officiel `indemnite-precarite`.
 
-**Refus d'un CDI proposé à l'issue d'un CDD ou d'une mission d'intérim** : l'employeur doit notifier la proposition selon un formalisme précis et informer France Travail du refus, ce qui peut affecter les droits du salarié. Procédure et délais à vérifier, ils sont récents.
+**Refus d'un CDI proposé à l'issue d'un CDD ou d'une mission d'intérim** (depuis le 1er janvier 2024 ; L1243-11-1 et R1243-2, L1251-33-1 et R1251-3-1) : l'employeur (ou l'entreprise utilisatrice pour l'intérim) notifie la proposition par écrit à date certaine **avant le terme**, pour un emploi similaire, et laisse un délai de réflexion raisonnable en précisant que le silence vaut refus. En cas de refus, il en informe France Travail par voie dématérialisée dans un délai encadré. Deux refus sur une période de douze mois peuvent priver le salarié de l'allocation chômage (L5422-1). Délais à vérifier.
 
 **Rupture anticipée du CDD** (L1243-1) : possible seulement en cas d'accord des parties, faute grave, force majeure, inaptitude constatée par le médecin du travail, ou embauche du salarié en CDI (avec préavis). Toute autre rupture ouvre des dommages-intérêts : au moins les salaires restant dus jusqu'au terme si elle vient de l'employeur.
 
@@ -171,7 +178,7 @@ Trame : mise en demeure par lettre recommandée avec AR ou remise en main propre
 
 **Départ volontaire à la retraite** (L1237-9) : à l'initiative du salarié, avec préavis (celui du licenciement, sauf disposition plus favorable) et **indemnité de départ à la retraite** — barème légal ou conventionnel, souvent plus favorable en CCN. Régime social et fiscal moins favorable que la mise à la retraite : vérifier sur boss.gouv.fr.
 
-**Mise à la retraite** (L1237-5 et suivants) : à l'initiative de l'employeur, soumise à une condition d'âge et à une procédure d'interrogation annuelle du salarié à partir d'un âge donné, avec possibilité pour lui de refuser. Une mise à la retraite hors conditions s'analyse en licenciement nul (discrimination liée à l'âge). Âges et délais à vérifier — ils ont été modifiés par les réformes des retraites successives.
+**Mise à la retraite** (L1237-5 et suivants) : à l'initiative de l'employeur, soumise à une condition d'âge et à une procédure d'interrogation annuelle du salarié à partir d'un âge donné, avec possibilité pour lui de refuser. Depuis la loi n° 2025-989 du 24 octobre 2025, la mise à la retraite est possible même si le salarié avait déjà l'âge requis à l'embauche. **Exception expérimentale** : le salarié embauché en **CDI de valorisation de l'expérience** (demandeur d'emploi senior, loi du 24 octobre 2025) peut être mis à la retraite d'office, sans pouvoir s'y opposer, dès qu'il remplit les conditions du taux plein. Une mise à la retraite hors conditions s'analyse en licenciement nul (discrimination liée à l'âge). Âges et délais à vérifier — ils ont été modifiés par les réformes des retraites successives.
 
 Simulateur officiel : `preavis-retraite`.
 

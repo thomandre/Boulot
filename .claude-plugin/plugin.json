@@ -1,0 +1,11 @@
+{
+  "name": "droit-du-travail",
+  "version": "1.0.0",
+  "description": "Droit du travail français à partir des sources officielles à jour : fins de contrat, indemnités, chômage, courriers RH. Vérifie en ligne, cite ses sources, signale ce qui reste conditionnel.",
+  "author": {
+    "name": "thomandre"
+  },
+  "repository": "https://github.com/thomandre/droit-du-travail",
+  "keywords": ["droit du travail", "rupture conventionnelle", "licenciement", "chômage", "RH", "france"],
+  "skills": ["./"]
+}

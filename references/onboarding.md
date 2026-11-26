@@ -1,8 +1,12 @@
 # Entretien d'installation
 
-À dérouler à la première utilisation du skill. Objectif : obtenir en une fois les paramètres qui conditionnent presque toutes les réponses de droit du travail, pour ne plus les redemander ensuite.
+> Révision : 2026-11-26 · validité : 12 mois
 
-**Avant toute question** : chercher un fichier `profil.json` dans le dossier de travail (modèle : `profil.example.json` à la racine du skill). S'il existe, le lire et ne demander que les champs vides ou périmés.
+À proposer quand l'utilisateur va revenir (RH, dossier suivi dans la durée) ou le demande — **pas** en réponse à une question ponctuelle, qui appelle d'abord une réponse (voir règle n°2 de `SKILL.md`). Objectif : obtenir en une fois les paramètres qui conditionnent presque toutes les réponses de droit du travail, pour ne plus les redemander ensuite.
+
+**Avant toute question**, chercher un profil existant et ne demander que les champs vides ou périmés :
+- avec accès aux fichiers (Claude Code, agent local) : `profil.json` dans le dossier de travail (modèle : `profil.example.json` à la racine du skill) ;
+- sur claude.ai ou ChatGPT : connaissances du projet, mémoire, ou fiche profil recollée par l'utilisateur.
 
 ## Comment mener l'entretien
 
@@ -74,6 +78,8 @@ Une fois l'entretien terminé, restituer une fiche courte et proposer de la cons
 ## Points ouverts
 - [ ] …
 ```
+
+Proposer de la conserver sous la forme adaptée à la plateforme : `profil.json` (fichiers locaux), document dans les connaissances du projet ou mémoire (claude.ai, ChatGPT), à défaut fiche markdown que l'utilisateur garde et recolle.
 
 Ne pas y consigner de données sensibles inutiles : nom du salarié, état de santé détaillé, adresse. Une situation se décrit très bien sans identifier la personne.
 

@@ -1,5 +1,7 @@
 # Sources officielles et méthode de vérification
 
+> Révision : 2026-11-26 · validité : 6 mois
+
 ## Ordre d'autorité
 
 1. **Légifrance** — le texte lui-même (Code du travail, lois, décrets, arrêtés, conventions collectives étendues, jurisprudence). C'est la seule source qui fait foi. `https://www.legifrance.gouv.fr`
@@ -48,7 +50,7 @@ https://code.travail.gouv.fr/contribution/<IDCC>-<slug>       → version conven
 
 Exemples de slugs utiles : `comment-determiner-lanciennete-du-salarie`, `arret-maladie-pendant-le-preavis-quelles-consequences`, `quelles-sont-les-conditions-de-la-clause-de-non-concurrence`, `quelle-peut-etre-la-duree-maximale-dun-cdd`.
 
-Quelques IDCC fréquents : 1486 (bureaux d'études techniques / Syntec), 1672 (sociétés d'assurances), 2120 (banque), 3248 (métallurgie), 1979 (HCR), 1090 (services de l'automobile), 1517 et 1505 (commerces de détail), 2098 (prestataires de services tertiaire), 1516 (organismes de formation), 3043 (propreté), 2264 (hospitalisation privée).
+Quelques IDCC fréquents : 1486 (bureaux d'études techniques / Syntec), 1672 (sociétés d'assurances), 2120 (banque), 3248 (métallurgie), 1979 (HCR), 1090 (services de l'automobile), 1517 (commerces de détail non alimentaires), 1505 (commerce de détail alimentaire non spécialisé), 2098 (prestataires de services tertiaire), 1516 (organismes de formation), 3043 (propreté), 2264 (hospitalisation privée).
 
 Ne pas deviner un IDCC. Le faire confirmer par l'utilisateur (bulletin de paie) ou par l'outil de recherche par SIRET.
 
@@ -70,7 +72,7 @@ Ne pas deviner un IDCC. Le faire confirmer par l'utilisateur (bulletin de paie) 
 
 ## Téléprocédures
 
-- **Rupture conventionnelle individuelle** : `https://www.telerc.travail.gouv.fr` — dépôt dématérialisé obligatoire de la demande d'homologation. Ne couvre **pas** les salariés protégés (procédure d'autorisation distincte auprès de l'inspection du travail).
+- **Rupture conventionnelle individuelle** : `https://www.telerc.travail.gouv.fr` — dépôt dématérialisé obligatoire de la demande d'homologation, sauf impossibilité d'utiliser le téléservice (formulaire cerfa n° 14598, après en avoir informé la DDETS). Ne couvre **pas** les salariés protégés (procédure d'autorisation distincte auprès de l'inspection du travail).
 - **Attestation employeur destinée à France Travail** : transmise via la DSN ; consulter `francetravail.fr` pour les modalités en vigueur.
 - **Inscription et demande d'allocation** : `https://www.francetravail.fr`, avec le simulateur d'allocation pour toute estimation de montant.
 
@@ -82,7 +84,11 @@ Ne pas deviner un IDCC. Le faire confirmer par l'utilisateur (bulletin de paie) 
 - Évolution récente : `travail-emploi.gouv.fr questions réponses <sujet> <année en cours>` — utiliser l'année réelle en cours, jamais une année antérieure.
 - Jurisprudence : `cour de cassation chambre sociale <thème> arrêt` puis remonter à la décision et relever son numéro de pourvoi et sa date.
 
-`web_fetch` n'ouvre qu'une URL déjà présente dans la conversation. Toujours faire une recherche d'abord, puis ouvrir le résultat.
+Sur certaines plateformes (claude.ai notamment), l'outil de lecture web n'ouvre qu'une URL déjà présente dans la conversation. En cas de refus, faire une recherche d'abord, puis ouvrir le résultat.
+
+## Contrôle des liens de ce skill
+
+`scripts/verifier_liens.py` teste toutes les URL citées dans les fiches et signale celles qui ne répondent plus. À lancer à chaque révision. Certains sites publics refusent les requêtes automatisées (code 403) : vérifier ces liens à la main avant de les déclarer morts.
 
 ## Articles du Code du travail à connaître pour naviguer
 

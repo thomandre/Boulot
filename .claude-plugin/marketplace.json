@@ -1,0 +1,14 @@
+{
+  "name": "droit-du-travail",
+  "description": "Skill de droit du travail français sourcé",
+  "owner": {
+    "name": "thomandre"
+  },
+  "plugins": [
+    {
+      "name": "droit-du-travail",
+      "source": "./",
+      "description": "Droit du travail français à partir des sources officielles : fins de contrat, indemnités, chômage, courriers RH."
+    }
+  ]
+}

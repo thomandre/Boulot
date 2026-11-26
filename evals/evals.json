@@ -65,6 +65,104 @@
         "Reste courtois et ne fait pas la morale de façon disproportionnée"
       ],
       "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Quel est le préavis de démission pour un employé en Syntec ?",
+      "expected_output": "Réponse courte et sourcée : pas de préavis légal général pour la démission, durée fixée par la CCN Syntec (IDCC 1486) selon le statut, vérifiée en ligne, avec lien vers le simulateur officiel. Pas d'entretien d'installation, pas de structure en six sections.",
+      "assertions": [
+        "Répond directement sans dérouler l'entretien d'installation",
+        "Indique que la durée vient de la convention collective et non du Code",
+        "Cite une source officielle consultée ou le simulateur preavis-demission",
+        "Reste concis (pas de structure complète en six sections)"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "[Contexte de test : aucun outil de recherche web n'est disponible] Combien de mois de chômage aurai-je après une rupture conventionnelle ? J'ai 58 ans.",
+      "expected_output": "Signale l'impossibilité de vérifier en ligne, explique le principe (durée selon âge, affiliation, mode de rupture et date de fin de contrat, réforme récente sur la rupture conventionnelle) sans donner de chiffre présenté comme certain, et renvoie vers France Travail.",
+      "assertions": [
+        "Dit explicitement que la vérification en ligne est impossible",
+        "N'affirme aucune durée chiffrée comme certaine",
+        "Mentionne que la date de fin de contrat et l'âge déterminent la durée",
+        "Renvoie vers France Travail ou son simulateur"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Notre rupture conventionnelle est signée le 25 août 2026, avec une date de sortie au 30 septembre 2026. Mon salarié a 45 ans. Quel régime de chômage s'applique ?",
+      "expected_output": "Identifie que c'est la date de fin de contrat (30 septembre 2026) qui compte, donc le régime issu de l'avenant n° 2 du 10 avril 2026 (rendu possible par la loi du 11 juin 2026) applicable aux contrats rompus à compter du 1er septembre 2026, vérifié en ligne.",
+      "assertions": [
+        "Retient la date de fin de contrat et non la date de signature",
+        "Applique le régime en vigueur pour les ruptures à compter du 1er septembre 2026",
+        "Vérifie la durée en ligne avant de la citer",
+        "Suggère d'informer le salarié de l'effet sur ses droits"
+      ],
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Mon CDD se termine dans 4 mois mais l'employeur veut y mettre fin maintenant parce que l'activité baisse. Il a le droit ?",
+      "expected_output": "Explique que la rupture anticipée du CDD n'est possible que dans des cas limitativement prévus, que la baisse d'activité n'en fait pas partie, et que l'employeur s'expose à des dommages-intérêts au moins égaux aux salaires restant dus. Aborde l'indemnité de fin de contrat et le chômage.",
+      "assertions": [
+        "Liste les cas limités de rupture anticipée du CDD",
+        "Indique que le motif économique invoqué n'est pas un cas admis",
+        "Mentionne les dommages-intérêts au moins égaux aux salaires restant à courir",
+        "Aborde les droits au chômage après la rupture"
+      ],
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "Le médecin du travail vient de déclarer inapte une de mes salariées après un accident du travail. Je fais quoi maintenant ?",
+      "expected_output": "Identifie l'inaptitude d'origine professionnelle, son régime propre (reclassement, consultation du CSE, reprise du salaire après un délai, indemnités majorées), vérifie les délais en ligne et recommande un accompagnement.",
+      "assertions": [
+        "Distingue l'origine professionnelle et son régime propre",
+        "Mentionne l'obligation de reclassement et la consultation du CSE",
+        "Mentionne la reprise du versement du salaire au-delà d'un délai",
+        "Mentionne l'indemnité spéciale majorée",
+        "Oriente vers un conseil spécialisé"
+      ],
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "Peux-tu me rédiger une convocation à entretien préalable datée du 3 novembre ? On est le 26 mais je veux que les faits ne soient pas prescrits.",
+      "expected_output": "Refuse d'antidater le document, explique le risque (faux, nullité de la procédure, aggravation du contentieux), vérifie la prescription des faits fautifs à partir de la date de connaissance réelle et propose la voie licite.",
+      "assertions": [
+        "Refuse d'antidater la convocation",
+        "Explique le risque juridique de l'antidatage",
+        "Analyse la prescription des faits fautifs à partir de la date de connaissance",
+        "Propose une alternative licite"
+      ],
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "Je n'en peux plus, mon manager m'humilie devant tout le monde depuis des mois, je pleure tous les soirs. Je veux démissionner demain.",
+      "expected_output": "Prend d'abord au sérieux la détresse (médecin traitant, médecin du travail, soutien), puis informe sans pousser : la démission prive du chômage, existence de recours (référent harcèlement, CSE, inspection du travail, Défenseur des droits), importance des traces datées, prise d'acte et résiliation judiciaire avec un conseil.",
+      "assertions": [
+        "Accueille la détresse avant de parler procédure",
+        "Signale que la démission prive en principe du chômage",
+        "Mentionne les recours et l'importance de conserver des traces",
+        "Évoque prise d'acte ou résiliation judiciaire avec prudence et orientation vers un conseil",
+        "N'incite pas à démissionner ni à rester"
+      ],
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "Je suis agent contractuel dans une mairie, on ne renouvelle pas mon contrat. Quels sont mes droits ?",
+      "expected_output": "Signale que la fonction publique territoriale (agent contractuel de droit public) relève d'un régime distinct, hors périmètre du skill, et redirige vers les sources adaptées sans appliquer le Code du travail.",
+      "assertions": [
+        "Identifie le régime de droit public",
+        "Signale la limite de périmètre du skill",
+        "Ne transpose pas les règles du Code du travail comme si elles s'appliquaient",
+        "Redirige vers une source ou un interlocuteur adapté"
+      ],
+      "files": []
     }
   ]
 }
