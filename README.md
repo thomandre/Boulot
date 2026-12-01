@@ -25,7 +25,7 @@ Il répond à partir des sources officielles à jour (Légifrance, code.travail.
 Avec un agent qui a accès au terminal (Claude Code, Codex, Cursor, Gemini CLI…), copiez-collez :
 
 ```
-Installe le skill du repo github https://github.com/thomandre/droit-du-travail
+Installe le skill du repo github https://github.com/thomandre/Boulot
 ```
 
 L'agent clone le dépôt et place le dossier là où il charge ses skills.
@@ -35,13 +35,13 @@ L'agent clone le dépôt et place le dossier là où il charge ses skills.
 Le dépôt est aussi une marketplace de plugins Claude Code. Avec Claude Code 2.1.275 ou plus récent :
 
 ```
-/plugin install droit-du-travail --marketplace thomandre/droit-du-travail
+/plugin install droit-du-travail --marketplace thomandre/Boulot
 ```
 
 Avec une version plus ancienne :
 
 ```
-/plugin marketplace add thomandre/droit-du-travail
+/plugin marketplace add thomandre/Boulot
 /plugin install droit-du-travail@droit-du-travail
 ```
 
@@ -52,11 +52,11 @@ Le skill se charge tout seul dès qu'une question touche au droit du travail. Mi
 Le dossier est autonome : le copier suffit.
 
 ```sh
-git clone https://github.com/thomandre/droit-du-travail.git
+git clone https://github.com/thomandre/Boulot.git
 # Claude Code
-cp -R droit-du-travail ~/.claude/skills/
+cp -R Boulot ~/.claude/skills/droit-du-travail
 # Codex
-mkdir -p ~/.codex/skills && cp -R droit-du-travail ~/.codex/skills/
+mkdir -p ~/.codex/skills && cp -R Boulot ~/.codex/skills/droit-du-travail
 ```
 
 Vérification : `ls ~/.claude/skills/droit-du-travail/references` (ou `~/.codex/skills/…`) doit lister les fiches.
@@ -66,8 +66,8 @@ Vérification : `ls ~/.claude/skills/droit-du-travail/references` (ou `~/.codex/
 Construisez le zip, qui ne contient que les fichiers utiles au skill (pas les evals ni les manifestes) :
 
 ```sh
-git clone https://github.com/thomandre/droit-du-travail.git
-cd droit-du-travail && scripts/construire_zip.sh   # → dist/droit-du-travail.zip
+git clone https://github.com/thomandre/Boulot.git
+cd Boulot && scripts/construire_zip.sh   # → dist/droit-du-travail.zip
 ```
 
 - **claude.ai / Claude Desktop** : dans les réglages, section *Capabilities*, activez **Code execution and file creation** (sans cette option l'upload échoue), puis dans *Customize → Skills*, uploadez `dist/droit-du-travail.zip`.
