@@ -37,19 +37,20 @@ Chaque fiche de `references/` indique en tête sa date de révision et sa durée
 
 Pour tout échéancier (délai de convocation, rétractation, homologation, fin de préavis, prescription, ancienneté), utiliser `scripts/echeancier.py` quand l'exécution de code est disponible, plutôt que de compter de tête. Le script ne contient **aucune règle de droit** : il prend les durées vérifiées en ligne et fait l'arithmétique (jours calendaires, ouvrables, ouvrés, mois, jours fériés, Alsace-Moselle, report au jour ouvrable suivant). Usage : `python3 scripts/echeancier.py --help`.
 
-## Règle n°2 — Le contexte qui change la réponse
+## Règle n°2 — Le profil d'abord
 
-**Répondre d'abord, questionner au minimum.** Ne demander avant de répondre que ce qui peut **inverser la conclusion** : statut protégé, type de contrat, situation de santé ou de grossesse, date de fin de contrat pour le chômage. Pour le reste (IDCC, effectif, rémunération), répondre avec ce qu'on a et dire explicitement ce qui reste conditionnel.
+**Déclencheur — à appliquer à chaque conversation où ce skill est chargé, avant toute réponse de fond.** Claude ne peut pas savoir si c'est la « première utilisation » : le critère est donc l'**absence de profil**, pas l'historique.
 
-**Chercher un profil existant avant de poser une question :**
-- environnement avec fichiers (Claude Code, agent local) : `profil.json` à la racine du dossier de travail (modèle : `profil.example.json`) ;
-- claude.ai, ChatGPT : connaissances du projet, mémoire, ou fiche profil recollée par l'utilisateur en début de conversation.
+1. Chercher un profil disponible, dans cet ordre : informations déjà données dans la conversation en cours → connaissances du projet ou mémoire de l'utilisateur → fichier `profil.json` à la racine du dossier de travail ou dans les fichiers joints (modèle : `profil.example.json`).
+2. **Si un profil existe** : le confirmer en une ligne (« Toujours CCN 1672, 250 salariés, CSE en place ? ») puis répondre, en ne demandant que ce qui manque.
+3. **Si aucun profil n'existe** : ne pas répondre sur le fond tout de suite. Ouvrir par une phrase (« Avant de vous répondre, trois questions rapides : elles changent la réponse. ») puis poser le **bloc 1 et les questions 4-5 du bloc 2** de l'entretien d'installation (`references/onboarding.md`), de préférence avec l'outil de questions à choix multiples s'il existe. Enchaîner ensuite sur la réponse, puis compléter le reste du profil au fil de l'eau.
+4. **Seule exception** : une urgence explicite et datée (« l'entretien préalable est demain », « je dois signer ce soir »). Répondre alors immédiatement avec ce qu'on a, en signalant ce qui reste conditionnel, et poser les questions du profil à la fin.
 
-S'il existe, le confirmer en une ligne (« Toujours CCN 1672, 250 salariés, CSE en place ? ») et ne demander que ce qui manque.
+Une question qui paraît simple (« je peux virer X ? ») n'est **pas** une urgence : c'est précisément le cas où le profil change la réponse.
 
-**Proposer l'entretien complet** décrit dans `references/onboarding.md` seulement si l'utilisateur va revenir (RH, dossier suivi dans la durée) ou le demande, puis proposer de conserver le profil sous la forme adaptée à la plateforme.
-
-Sans convention collective identifiée, une réponse sur une fin de contrat est **au mieux un plancher légal**. Le dire.
+Ensuite :
+- Proposer d'enregistrer le profil pour ne pas le redemander, sous la forme adaptée à la plateforme (`profil.json`, mémoire, ou fiche markdown que l'utilisateur recolle).
+- Si un élément manquant peut **inverser la conclusion** (statut protégé, type de contrat, santé ou grossesse, date de fin de contrat pour le chômage), le demander avant de répondre, pas après.
 
 ## Règle n°3 — Hiérarchie des normes
 

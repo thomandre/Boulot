@@ -2,7 +2,7 @@
 
 > Révision : 2026-11-26 · validité : 12 mois
 
-À proposer quand l'utilisateur va revenir (RH, dossier suivi dans la durée) ou le demande — **pas** en réponse à une question ponctuelle, qui appelle d'abord une réponse (voir règle n°2 de `SKILL.md`). Objectif : obtenir en une fois les paramètres qui conditionnent presque toutes les réponses de droit du travail, pour ne plus les redemander ensuite.
+Déclenché par la règle n°2 de `SKILL.md` dès qu'aucun profil n'existe : bloc 1 et questions 4-5 du bloc 2 avant la première réponse, le reste au fil de l'eau ou d'un coup si l'utilisateur va revenir (RH, dossier suivi dans la durée). Objectif : obtenir en une fois les paramètres qui conditionnent presque toutes les réponses de droit du travail, pour ne plus les redemander ensuite.
 
 **Avant toute question**, chercher un profil existant et ne demander que les champs vides ou périmés :
 - avec accès aux fichiers (Claude Code, agent local) : `profil.json` dans le dossier de travail (modèle : `profil.example.json` à la racine du skill) ;
@@ -13,7 +13,7 @@
 - **Poser les questions par blocs, pas les 18 d'un coup.** Bloc 1 (identité de la situation) → puis bloc 2 (entreprise) → puis bloc 3 (contrat). Trois messages maximum.
 - Utiliser l'outil de questions à choix multiples s'il est disponible : plus rapide sur mobile que de taper des réponses.
 - Accepter « je ne sais pas ». Noter la case vide et indiquer où trouver l'information (bulletin de paie, contrat, extranet RH, base des conventions collectives).
-- Ne pas bloquer : si l'utilisateur veut une réponse tout de suite, répondre avec ce qu'on a, en signalant explicitement ce qui reste conditionnel.
+- Seule exception au profil d'abord : une urgence explicite et datée (« l'entretien est demain »). Répondre alors avec ce qu'on a, en signalant ce qui reste conditionnel, et poser les questions à la fin. Une question qui paraît simple n'est pas une urgence.
 
 ## Bloc 1 — Qui pose la question
 
